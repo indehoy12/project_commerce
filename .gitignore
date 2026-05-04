@@ -1,0 +1,6 @@
+.env
+vendor/
+writable/cache/
+writable/debugbar/
+writable/session/
+writable/logs/
